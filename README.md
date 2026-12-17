@@ -14,3 +14,4 @@
     ln -sf ~/.local/nvim/bin/nvim ~/.local/bin/nvim
     rm nvim-linux-x86_64.tar.gz
     ```
+- **LazyVim** - [Installation](https://www.lazyvim.org/installation)
