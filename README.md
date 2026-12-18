@@ -24,4 +24,36 @@
     rm nvim-linux-x86_64.tar.gz
     ```
 
-- **LazyVim** - [Installation](https://www.lazyvim.org/installation)
+- Neovim - Fix MarkDown Preview
+
+    **Make sure that you forwarded port: 8084 on ssh using local forawrding.**
+
+    **Add the following to ssh/.config**
+
+    ```
+    Host ubuntu-srv
+      HostName 192.168.100.2
+      User hslim
+      LocalForward 8084 127.0.0.1:8084
+    ```
+
+    ```
+    cat ~/.config/nvim/lua/plugins/markdown.lua
+    return {
+      {
+        "iamcco/markdown-preview.nvim",
+        init = function()
+          vim.g.mkdp_filetypes = { "markdown" }
+          vim.g.mkdp_port = "8084"
+          vim.g.mkdp_open_to_the_world = 1
+          vim.g.mkdp_open_ip = "127.0.0.1"
+
+          -- Print the preview URL in Neovim instead of failing silently
+          vim.g.mkdp_echo_preview_url = 1
+
+        end,
+      },
+    }
+    ```
+
+-**LazyVim** - [Installation](https://www.lazyvim.org/installation)
