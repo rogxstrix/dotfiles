@@ -24,6 +24,8 @@
     rm nvim-linux-x86_64.tar.gz
     ```
 
+- **LazyVim** - [Installation](https://www.lazyvim.org/installation)
+
 - Neovim - Fix MarkDown Preview
 
     **Make sure that you forwarded port: 8084 on ssh using local forawrding.**
@@ -55,5 +57,3 @@
       },
     }
     ```
-
--**LazyVim** - [Installation](https://www.lazyvim.org/installation)
